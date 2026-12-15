@@ -7,8 +7,8 @@ export const siteConfig = {
   // MODE VACANCES - Canvia això per activar/desactivar
   // ===========================================
   vacation: {
-    enabled: false,                         // true = mostrar banner, false = ocultar
-    returnDate: "13 de Febrer",             // Data de tornada
+    enabled: true,                          // true = mostrar banner, false = ocultar
+    returnDate: "12 de febrer",             // Data de tornada
     message: "Estem de vacances! Ens veiem aviat."  // Missatge personalitzat
   },
 
